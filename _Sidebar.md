@@ -1,1 +1,7 @@
-test
+- setURL
+- get
+- getfile
+- put
+- patch
+- addto
+- delete
