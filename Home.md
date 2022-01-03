@@ -35,12 +35,17 @@ Authentication and User Management
 
 |feature|basic|advanced|
 |-|-|-|
-|selauth|✔️|✔️|
-|desauth|✔️|✔️|
-|clear|✔️|✔️|
+|selauth 🌐|✔️|✔️|
+|desauth 🌐|✔️|✔️|
+|clear 🌐|✔️|✔️|
 |sign_in_ep|✔️|✔️|
 |send_password_reset_email||✔️|
 |sign_up_ep||✔️|
 |sign_in_anonym||✔️|
-|||✔️|
-|||✔️|
+|verify_password_reset_code||⚠️|
+|confirm_password_reset||⚠️|
+|change_email||✔️|
+|change_password||✔️|
+
+⚠️ ...untested or not complete
+🌐 ...changes the type of access to the Realtime Database
