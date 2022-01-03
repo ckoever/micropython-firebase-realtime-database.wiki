@@ -11,3 +11,36 @@ REST API support:
 
 - [x] Authentication and User Management
 - [x] Realtime Database
+
+A full list of supported features
+
+Realtime Database
+
+|feature|module version|
+|-|-|
+
+|feature|minimal|basic|advanced|
+|-|-|-|-|
+|get|✔️|✔️|✔️|
+|put|✔️|✔️|✔️|
+|delete|✔️|✔️|✔️|
+|patch||✔️|✔️|
+|addto|||✔️|
+|getfile|||✔️|
+
+Authentication and User Management
+
+|feature|module version|
+|-|-|
+
+|feature|basic|advanced|
+|-|-|-|
+|selauth|✔️|✔️|
+|desauth|✔️|✔️|
+|clear|✔️|✔️|
+|sign_in_ep|✔️|✔️|
+|send_password_reset_email||✔️|
+|sign_up_ep||✔️|
+|sign_in_anonym||✔️|
+|||✔️|
+|||✔️|
